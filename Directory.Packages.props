@@ -2,7 +2,7 @@
   <!-- Framework-agnostic packages (shared across all targets) -->
   <ItemGroup>
     <PackageVersion Include="altcover" Version="9.1.2" />
-    <PackageVersion Include="Meziantou.Polyfill" Version="1.0.174">
+    <PackageVersion Include="Meziantou.Polyfill" Version="1.0.177">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageVersion>
